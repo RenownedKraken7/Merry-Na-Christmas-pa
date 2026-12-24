@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Christmas Card for You</title>
+<meta name="claude:search" content="An animated Christmas greeting card with a night sky, aurora borealis, snow, stars and a glowing tree. Type your name, open the card, add ornaments, make shooting stars, read wishes and play Jingle Bells.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="christmas.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<svg id="santa" viewBox="0 0 400 130" aria-hidden="true">
+  <defs><linearGradient id="fur" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#795336"/><stop offset="1" stop-color="#472b18"/></linearGradient></defs>
+  <path fill="none" stroke="#b79a4d" stroke-width="1.6" d="M94 68Q150 82 220 54Q270 72 322 54"/>
+  <circle cx="24" cy="56" r="18" fill="#57351e"/>
+  <path fill="#8d0c21" d="M36 82q-2-36 30-36t32 36z"/>
+  <circle cx="68" cy="34" r="18" fill="#ad8f75"/>
+  <path fill="#b7b7b7" d="M51 39q4 24 18 24t18-24q-9 9-18 4-9 5-18-4z"/>
+  <image href="face.png" x="50" y="16" width="36" height="36" preserveAspectRatio="xMidYMid slice" style="clip-path:circle(50%)" onerror="this.remove()"/>
+  <path fill="#8d0c21" d="M50 22q14-32 40-10l4 14-12-6q-16-8-32 2z"/>
+  <path stroke="#b7b7b7" stroke-width="6" stroke-linecap="round" d="M51 21q17-8 34 0"/>
+  <circle cx="94" cy="27" r="5" fill="#b7b7b7"/>
+  <path fill="#750a1c" d="M8 62q10-8 18 4 10 14 30 12h24q14-2 18-20 12 0 10 16-4 28-30 28H34Q8 98 8 62Z"/>
+  <path fill="none" stroke="#b79a4d" stroke-width="3.5" stroke-linecap="round" d="M10 64q4 30 28 31h40q24-2 29-29M14 112h88q18-2 14-18M36 100l-4 12m46-12 4 12"/>
+  <g transform="translate(196 34)"><g class="bob" style="animation-delay:0s"><g transform="translate(13 30)"><g class="leg" style="animation-delay:-0.45s"><path fill="none" stroke="#402818" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M0 0 4 15 1 30"/><path fill="#140c08" d="M-2 28h6l2 6h-8z"/></g></g><g transform="translate(48 30)"><g class="leg" style="animation-delay:-0.9s"><path fill="none" stroke="#402818" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M0 0 4 15 1 30"/><path fill="#140c08" d="M-2 28h6l2 6h-8z"/></g></g><path fill="url(#fur)" d="M4 22Q8 11 26 14Q42 16 49 10L58-4Q61-9 68-7L78 0Q81 4 76 6L66 7Q63 24 55 32Q42 40 22 36Q6 36 4 22Z"/><path fill="#a89c8c" d="M5 17l-7-4 4 11zM55 30q8-8 8-20l-7 9z"/><path fill="#4e311d" d="M59-5 53-13 63-8Z"/><circle cx="68" cy="-2" r="1.5" fill="#0f0905"/><circle cx="78" cy="3" r="2.6" fill="#1e120b"/><path fill="none" stroke="#9c8866" stroke-width="2.4" stroke-linecap="round" d="M63-8Q56-18 58-30M59-18l-8-5M58-25l6-5M67-8Q70-18 80-25M72-18l9 0M75-21l0-9"/><path stroke="#8d0c21" stroke-width="4" d="M50 12 64 22"/><circle cx="58" cy="19" r="2.5" fill="#b79a4d"/><g transform="translate(18 32)"><g class="leg" style="animation-delay:0s"><path fill="none" stroke="#63402a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M0 0 4 15 1 30"/><path fill="#140c08" d="M-2 28h6l2 6h-8z"/></g></g><g transform="translate(51 30)"><g class="leg" style="animation-delay:-0.45s"><path fill="none" stroke="#63402a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M0 0 4 15 1 30"/><path fill="#140c08" d="M-2 28h6l2 6h-8z"/></g></g></g></g><g transform="translate(298 34)"><g class="bob" style="animation-delay:-0.3s"><g transform="translate(13 30)"><g class="leg" style="animation-delay:-0.75s"><path fill="none" stroke="#402818" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M0 0 4 15 1 30"/><path fill="#140c08" d="M-2 28h6l2 6h-8z"/></g></g><g transform="translate(48 30)"><g class="leg" style="animation-delay:-1.2s"><path fill="none" stroke="#402818" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M0 0 4 15 1 30"/><path fill="#140c08" d="M-2 28h6l2 6h-8z"/></g></g><path fill="url(#fur)" d="M4 22Q8 11 26 14Q42 16 49 10L58-4Q61-9 68-7L78 0Q81 4 76 6L66 7Q63 24 55 32Q42 40 22 36Q6 36 4 22Z"/><path fill="#a89c8c" d="M5 17l-7-4 4 11zM55 30q8-8 8-20l-7 9z"/><path fill="#4e311d" d="M59-5 53-13 63-8Z"/><circle cx="68" cy="-2" r="1.5" fill="#0f0905"/><circle cx="78" cy="3" r="2.6" fill="#b72a2a"/><path fill="none" stroke="#9c8866" stroke-width="2.4" stroke-linecap="round" d="M63-8Q56-18 58-30M59-18l-8-5M58-25l6-5M67-8Q70-18 80-25M72-18l9 0M75-21l0-9"/><path stroke="#8d0c21" stroke-width="4" d="M50 12 64 22"/><circle cx="58" cy="19" r="2.5" fill="#b79a4d"/><g transform="translate(18 32)"><g class="leg" style="animation-delay:-0.3s"><path fill="none" stroke="#63402a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M0 0 4 15 1 30"/><path fill="#140c08" d="M-2 28h6l2 6h-8z"/></g></g><g transform="translate(51 30)"><g class="leg" style="animation-delay:-0.75s"><path fill="none" stroke="#63402a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M0 0 4 15 1 30"/><path fill="#140c08" d="M-2 28h6l2 6h-8z"/></g></g></g></g>
+</svg>
+
+<main>
+  <section id="cover">
+    <h1>Online Wishing Site</h1>
+    <p>Merry Christmas and Advance Happy New Year, Teh!</p>
+    <button id="open">Open it?</button>
+  </section>
+
+  <section id="card" hidden>
+    <h1 id="greeting">Merry Christmas teh, Denise!</h1>
+    <svg id="tree" viewBox="0 0 300 330" role="button" tabindex="0" aria-label="Christmas tree. Tap to read your saved wishes.">
+      <defs>
+        <linearGradient id="leaf" x1="0" x2="1"><stop stop-color="#16c46a"/><stop offset="1" stop-color="#06723f"/></linearGradient>
+        <linearGradient id="ribbon" x1="0" x2="1"><stop stop-color="#f4b400"/><stop offset=".5" stop-color="#fff0a8"/><stop offset="1" stop-color="#f4b400"/></linearGradient>
+        <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#e3143c"/><circle cx="11" cy="11" r="2.5" fill="#ff7891"/></pattern>
+      </defs>
+      <rect x="139" y="215" width="22" height="95" fill="#6b3f22"/>
+      <ellipse cx="150" cy="316" rx="128" ry="17" fill="var(--snow)"/>
+      <g fill="url(#leaf)" style="filter:drop-shadow(0 4px 3px #0007)">
+        <path d="M150 135 254 220q-17 14-35 3-17 15-35 2-17 15-34 2-17 13-34-2-18 13-35-2-18 11-35-3Z"/>
+        <path d="M150 85 230 162q-13 12-27 3-13 13-26 2-13 13-27 1-14 12-27-1-13 11-26-2-14 9-27-3Z"/>
+        <path d="M150 36 210 106q-10 10-20 2-10 12-20 2-10 11-20 1-10 10-20-1-10 10-20-2-10 8-20-2Z"/>
+      </g>
+      <path d="m150 10 8 18 20 2-15 13 5 20-18-11-18 11 5-20-15-13 20-2Z" fill="#ffd93d" style="filter:drop-shadow(0 0 10px #ffe680)"/>
+      <g id="garlands"></g>
+      <g id="ornaments"></g>
+      <g id="gift" tabindex="0" role="button" aria-label="Open the present" style="filter:drop-shadow(0 5px 5px #0008)">
+        <rect x="101" y="232" width="98" height="76" rx="4" fill="url(#dots)"/>
+        <rect x="95" y="216" width="110" height="20" rx="4" fill="#f21f49"/>
+        <rect x="140" y="216" width="20" height="92" fill="url(#ribbon)"/>
+        <path fill="url(#ribbon)" d="M150 217C120 217 118 196 134 198Q146 200 150 217Q154 200 166 198C182 196 180 217 150 217Z"/>
+      </g>
+    </svg>
+    <p id="wish" aria-live="polite">Tap the tree to read your wishes, or the gift for a surprise.</p>
+    <div class="row">
+      <button id="musicBtn" class="quiet">Stop music</button>
+    </div>
+    <div class="wishbar">
+      <input id="myWish" maxlength="60" placeholder="Type your Christmas wish" aria-label="Your Christmas wish">
+      <button id="sendWish">Send wish</button>
+    </div>
+  </section>
+</main>
+
+<dialog id="envelope" aria-labelledby="noteTitle">
+  <div class="letter">
+    <div class="bar">
+      <button id="backBtn" class="icon" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      <h2 id="noteTitle">Your wishes</h2>
+    </div>
+    <ul id="wishList"></ul>
+    <div id="sticky" hidden></div>
+  </div>
+</dialog>
+
+<script src="christmas.js"></script>
+</body>
+</html>
