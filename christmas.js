@@ -207,7 +207,7 @@ function toggleMusic() {
     audio.resume();
     playSong();
   }
-  $("musicBtn").textContent = audio ? "Stop music" : "Play Silent Night";
+  $("musicBtn").textContent = audio ? "Stop The Music" : "Play Silent Night";
 }
 
 /* ---------- Wishes: saved in this browser ---------- */
@@ -314,7 +314,7 @@ function animateEmoji(symbol, from, to, duration) {
   ).onfinish = () => item.remove();
 }
 
-const GREETINGS = ["Merry", "Christmas", "Happy", "New Year", "Joy", "Love", "Peace", "Blessings"];
+const GREETINGS = ["Merry", "Christmas", "Happy", "New Year", "Joy", "Paldo", "Peace", "Blessings", "Birthday", "Paldoooo!"];
 let presentOpen = false;
 
 function shuffle(list) {
